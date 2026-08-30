@@ -1,0 +1,14 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Login — Lab 5</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><main class="shell narrow"><a href="/">← Lab overview</a>
+<section class="card"><small>EMPLOYEE PORTAL</small><h1>Sign in</h1>
+<div class="creds"><b>Training account</b><br><code>alice / Alice2025!</code></div>
+{% if error %}<div class="alert">{{error}}</div>{% endif %}
+<form method="POST"><label>Username</label><input name="username" required><label>Password</label><input type="password" name="password" required><button class="btn">Sign in</button></form>
+</section>
+<section class="card"><h2>Hints</h2>
+<details><summary>Hint 1</summary><p>Change the email normally and inspect the request.</p></details>
+<details><summary>Hint 2</summary><p>Look for an unpredictable value in the POST body or request headers.</p></details>
+<details><summary>Hint 3</summary><p>CSRF abuses an authenticated browser's authority; it does not require knowing the victim's password.</p></details>
+<details><summary>Hint 4</summary><p>First prove the request works in Burp Repeater. Then make a local HTML form submit the same request.</p></details>
+</section></main></body></html>

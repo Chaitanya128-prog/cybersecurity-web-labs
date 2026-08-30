@@ -1,0 +1,18 @@
+*{box-sizing:border-box}
+body{margin:0;background:#0b1220;color:#e5e7eb;font-family:Inter,Arial,sans-serif}
+.container{width:min(940px,92%);margin:44px auto}.narrow{width:min(680px,92%)}
+.topbar{display:flex;justify-content:space-between;gap:20px;align-items:flex-start;margin-bottom:24px}
+h1{font-size:38px;margin:10px 0 4px}h2{margin-top:0}
+p,li{color:#b9c4d4;line-height:1.65}.subtitle,.muted{color:#8f9db1}
+.tag,.difficulty,.skills span{display:inline-block;border:1px solid #334155;background:#172033;border-radius:999px;padding:6px 10px;font-size:12px;font-weight:700;letter-spacing:.06em}
+.difficulty{color:#93c5fd}.card{background:#111a2b;border:1px solid #26354c;border-radius:15px;padding:28px;margin-bottom:18px;box-shadow:0 12px 35px rgba(0,0,0,.18)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.objective{border-color:#31558a}
+.skills{display:flex;flex-wrap:wrap;gap:9px}.skills span{color:#cbd5e1;font-weight:600}
+.button{display:inline-block;background:#2563eb;color:#fff;border:0;border-radius:9px;padding:12px 18px;text-decoration:none;font-weight:700;cursor:pointer;margin-top:12px}.secondary{background:#334155}.full{width:100%}
+label{display:block;font-weight:700;margin:18px 0 7px}input{width:100%;padding:13px;border-radius:9px;border:1px solid #475569;background:#0c1423;color:#fff;font-size:15px}
+.alert{background:#3b1218;border:1px solid #8b303d;border-radius:9px;padding:12px;color:#fecdd3}
+details{border-top:1px solid #26354c;padding:14px 0}summary{cursor:pointer;color:#93c5fd;font-weight:700}
+code{background:#020617;padding:3px 7px;border-radius:5px;color:#86efac}.flag-box{margin:24px 0;padding:22px;border:1px solid #166534;background:#052e16;border-radius:12px}.flag-box code{display:block;margin-top:12px;padding:13px;font-size:15px}
+.profile{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:20px 0}.profile div{padding:15px;background:#172033;border-radius:9px}.profile span{display:block;color:#8f9db1;font-size:12px;margin-bottom:6px}.profile strong{display:block}
+.info-box{padding:18px;background:#172033;border-radius:10px}.success{color:#86efac}.back{display:inline-block;color:#93c5fd;text-decoration:none;margin-bottom:16px}
+@media(max-width:700px){.grid{grid-template-columns:1fr}.topbar{display:block}.profile{grid-template-columns:1fr}}

@@ -1,0 +1,41 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Dashboard — Lab 1</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="container">
+  <a class="back" href="/">← Lab overview</a>
+
+  <section class="card">
+    <span class="tag success">AUTHENTICATED</span>
+    <h1>Employee Dashboard</h1>
+
+    <div class="profile">
+      <div><span>Username</span><strong>{{ username }}</strong></div>
+      <div><span>Role</span><strong>{{ user.role }}</strong></div>
+      <div><span>Email</span><strong>{{ user.email }}</strong></div>
+    </div>
+
+    {% if is_admin %}
+      <div class="flag-box">
+        <p>🔐 Restricted Administrator Area</p>
+        <h2>Congratulations!</h2>
+        <p>You identified the authentication weaknesses and reached the privileged account.</p>
+        <code>{{ flag }}</code>
+      </div>
+    {% else %}
+      <div class="info-box">
+        <h2>Standard account</h2>
+        <p>You authenticated successfully, but this account does not have administrator privileges.</p>
+      </div>
+    {% endif %}
+
+    <a class="button secondary" href="/logout">Log out</a>
+  </section>
+</div>
+</body>
+</html>

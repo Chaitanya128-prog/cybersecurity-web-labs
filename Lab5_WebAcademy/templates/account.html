@@ -1,0 +1,9 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Account — Lab 5</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><main class="shell narrow">
+<header><b>CyberLearn <span>Web Academy</span></b><a href="/logout">Logout</a></header>
+<h1>Account Settings</h1><p class="muted">Signed in as <strong>{{username}}</strong>.</p>
+<section class="card"><h2>Change email</h2><p class="muted">Current email: <strong>{{email}}</strong></p>
+<form method="POST" action="/change-email"><label>New email</label><input type="email" name="email" value="{{email}}" required><button class="btn">Update email</button></form>
+<div class="tester-note"><b>Tester note:</b> Inspect the POST request carefully. Is there a CSRF token?</div>
+</section></main></body></html>

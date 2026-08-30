@@ -1,0 +1,50 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Product Search — Lab 2</title><link rel="stylesheet" href="/static/style.css"></head>
+<body>
+<main class="container narrow">
+<a class="back" href="/">← Lab overview</a>
+<section class="card">
+<span class="tag">INTERNAL PRODUCT SEARCH</span>
+<h1>Search Products</h1>
+<form method="GET" action="/search">
+<label for="q">Search</label>
+<input id="q" name="q" value="{{q}}" placeholder="e.g. mouse" autocomplete="off">
+<button class="button full" type="submit">Search</button>
+</form>
+
+{% if error %}
+<div class="alert"><strong>Database error:</strong> {{error}}</div>
+{% endif %}
+
+{% if q %}
+<p class="muted">Search results for: <strong>{{q}}</strong></p>
+{% endif %}
+
+{% if results %}
+<div class="results">
+{% for row in results %}
+<article class="result">
+<div><h3>{{row[1]}}</h3><span>{{row[2]}}</span></div>
+<strong>{{row[3]}}</strong>
+{% if row[4] != "Public product" %}
+<code>{{row[4]}}</code>
+{% endif %}
+</article>
+{% endfor %}
+</div>
+{% elif q and not error %}
+<p class="no-results">No products found.</p>
+{% endif %}
+</section>
+
+<section class="card">
+<h2>Investigation hints</h2>
+<details><summary>Hint 1 — Observe</summary><p>Search for <code>mouse</code>. Look at the URL and find the <code>q</code> parameter.</p></details>
+<details><summary>Hint 2 — Think</summary><p>The application builds a SQL WHERE condition using your input. What if your input changes that condition?</p></details>
+<details><summary>Hint 3 — Boolean test</summary><p>Try a harmless true/false SQL condition and compare the number of returned records.</p></details>
+<details><summary>Hint 4 — Burp</summary><p>Send the GET request to Repeater and change only <code>q</code>.</p></details>
+<details><summary>Hint 5 — Strong</summary><p>A classic boolean-style SQL injection can make the WHERE condition true for many rows in this training database.</p></details>
+</section>
+</main>
+</body></html>

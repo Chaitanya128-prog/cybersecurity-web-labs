@@ -1,0 +1,13 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Lab 5 — CSRF</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><main class="shell">
+<header><b>CyberLearn <span>Web Academy</span></b><strong>LAB 05</strong></header>
+<section class="hero"><small>AUTHENTICATION SECURITY • INTERMEDIATE</small>
+<h1>Account Settings</h1><p>Investigate whether a state-changing account action is protected against Cross-Site Request Forgery.</p></section>
+<div class="grid">
+<section class="card"><h2>Scenario</h2><p>An employee portal allows authenticated users to change their email address. The application uses a session cookie, but the state-changing request may not have an anti-CSRF control.</p></section>
+<section class="card"><h2>Mission</h2><ol><li>Log in as Alice.</li><li>Map the email-change request.</li><li>Inspect the request for a CSRF token.</li><li>Prove whether the action can be triggered cross-site.</li><li>Document the security impact and remediation.</li></ol></section>
+</div>
+<section class="card"><h2>Learning objectives</h2><div class="skills"><i>CSRF</i><i>Sessions</i><i>State-changing requests</i><i>Burp Repeater</i><i>Origin / Referer</i><i>CSRF tokens</i></div></section>
+<section class="card"><h2>Rules</h2><p>This is an intentionally vulnerable localhost training target. Use only the supplied account and harmless local PoCs.</p><a class="btn" href="/login">Launch Lab →</a></section>
+</main></body></html>

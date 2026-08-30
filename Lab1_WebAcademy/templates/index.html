@@ -1,0 +1,70 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Lab 1 — Authentication Investigation</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="container">
+  <header class="topbar">
+    <div>
+      <span class="tag">CYBERLEARN • LAB 01</span>
+      <h1>Authentication Investigation</h1>
+      <p class="subtitle">Username Enumeration & Weak Credentials</p>
+    </div>
+    <span class="difficulty">BEGINNER</span>
+  </header>
+
+  <section class="grid">
+    <div class="card">
+      <h2>Scenario</h2>
+      <p>
+        You are conducting a basic security assessment of an internal employee portal.
+        The security team suspects that the login system may reveal too much information
+        about user accounts and may contain weak credentials.
+      </p>
+      <p>
+        Your task is to investigate the authentication workflow, identify the weakness,
+        and reach the administrator dashboard.
+      </p>
+    </div>
+
+    <div class="card objective">
+      <h2>🎯 Objective</h2>
+      <ol>
+        <li>Understand how the login request works.</li>
+        <li>Determine whether the application reveals valid usernames.</li>
+        <li>Use a controlled lab wordlist to investigate weak credentials.</li>
+        <li>Authenticate as the administrator.</li>
+        <li>Capture the flag and explain the root cause.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Skills you'll practice</h2>
+    <div class="skills">
+      <span>HTTP Requests</span>
+      <span>Burp Suite Proxy</span>
+      <span>Burp Repeater</span>
+      <span>Response Analysis</span>
+      <span>Credential Security</span>
+      <span>Authentication Testing</span>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Rules of engagement</h2>
+    <ul>
+      <li>This application is intentionally vulnerable.</li>
+      <li>Test only this local training target.</li>
+      <li>Do not use real credentials or real accounts.</li>
+      <li>The included wordlist is deliberately small and lab-specific.</li>
+    </ul>
+    <a class="button" href="/login">Start Investigation →</a>
+  </section>
+</div>
+</body>
+</html>

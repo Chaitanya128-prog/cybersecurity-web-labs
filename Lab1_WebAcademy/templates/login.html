@@ -1,0 +1,58 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Employee Portal — Login</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="container narrow">
+  <a class="back" href="/">← Lab overview</a>
+
+  <section class="card login-card">
+    <span class="tag">INTERNAL EMPLOYEE PORTAL</span>
+    <h1>Sign in</h1>
+    <p class="muted">Use your corporate account to continue.</p>
+
+    {% if message %}
+      <div class="alert">{{ message }}</div>
+    {% endif %}
+
+    <form method="POST" action="/login">
+      <label for="username">Username</label>
+      <input id="username" name="username" autocomplete="off" placeholder="e.g. jsmith" required>
+
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password" placeholder="Password" required>
+
+      <button class="button full" type="submit">Sign in</button>
+    </form>
+  </section>
+
+  <section class="card">
+    <h2>Investigation hints</h2>
+
+    <details>
+      <summary>Hint 1 — Observe</summary>
+      <p>Don't focus only on the password. Compare what the application says when the username is changed.</p>
+    </details>
+
+    <details>
+      <summary>Hint 2 — Compare</summary>
+      <p>Try a clearly made-up username and then a likely account name. Are the responses identical?</p>
+    </details>
+
+    <details>
+      <summary>Hint 3 — Confirm</summary>
+      <p>If you find a username that exists, use the small wordlist in <code>wordlists/lab-passwords.txt</code> against this local lab only. You are looking for a weak credential, not performing a large-scale password attack.</p>
+    </details>
+
+    <details>
+      <summary>Hint 4 — Burp Suite</summary>
+      <p>Capture the POST request to <code>/login</code>. Repeater is enough to manually compare responses; Intruder can be used with the included lab wordlist if you want to practice it.</p>
+    </details>
+  </section>
+</div>
+</body>
+</html>

@@ -1,0 +1,11 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Dashboard — Lab 3</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><div class="shell"><header class="nav"><div class="brand">CyberLearn <span>Web Academy</span></div><div><span class="userpill">{{user.name}}</span><a class="navlink" href="/logout">Logout</a></div></header>
+<main>
+<div class="pagehead"><div><div class="eyebrow">AUTHENTICATED SESSION</div><h1>Employee Dashboard</h1><p class="muted">Welcome, {{user.name}}. These are your visible resources.</p></div></div>
+<div class="grid">
+<section class="card"><h2>Your Profile</h2><p><strong>{{user.name}}</strong><br>{{user.email}}<br>{{user.department}} · {{user.role}}</p><a class="textlink" href="/profile/{{user.username}}">View profile →</a></section>
+<section class="card"><h2>Your Orders</h2>{% for o in orders %}<div class="row"><div><strong>{{o.id}}</strong><small>{{o.product}}</small></div><a class="textlink" href="/api/orders/{{o.id}}">JSON →</a></div>{% endfor %}</section>
+<section class="card"><h2>Your Invoices</h2>{% for i in invoices %}<div class="row"><div><strong>{{i.id}}</strong><small>{{i.title}} · {{i.amount}}</small></div><a class="textlink" href="/invoice/{{i.id}}">View →</a></div>{% endfor %}</section>
+<section class="card lab-note"><h2>Tester Notes</h2><p>Normal functionality only shows resources owned by your account. Your job is to determine whether the backend enforces that ownership when an object identifier is changed.</p></section>
+</div>
+</main></div></body></html>

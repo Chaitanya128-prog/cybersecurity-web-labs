@@ -1,0 +1,15 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Login — Lab 3</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><div class="shell"><header class="nav"><div class="brand">CyberLearn <span>Web Academy</span></div><span class="labno">LAB 03</span></header>
+<main class="narrow"><a class="back" href="/">← Lab overview</a>
+<section class="card login"><div class="eyebrow">EMPLOYEE PORTAL</div><h1>Sign in</h1><p class="muted">Use the training account provided below.</p>
+<div class="credential"><strong>Training account</strong><code>alice / Alice2025!</code></div>
+{% if error %}<div class="alert">{{error}}</div>{% endif %}
+<form method="POST"><label>Username</label><input name="username" autocomplete="off" required><label>Password</label><input type="password" name="password" required><button class="button full">Sign in</button></form>
+</section>
+<section class="card"><h2>Hints</h2>
+<details><summary>Hint 1 — Start with the dashboard</summary><p>After login, don't immediately attack anything. Identify the links and IDs used by normal functionality.</p></details>
+<details><summary>Hint 2 — Look for object references</summary><p>Profile URLs, invoice URLs and API endpoints contain identifiers. These identifiers may be direct references to server-side objects.</p></details>
+<details><summary>Hint 3 — Authorization question</summary><p>Authentication answers "who am I?" Authorization answers "may I access this object?" Test the second question.</p></details>
+<details><summary>Hint 4 — Burp</summary><p>Capture a normal request and send it to Repeater. Change only the object identifier and compare the response.</p></details>
+<details><summary>Hint 5 — API</summary><p>The dashboard has an order reference. The server also exposes a JSON endpoint for orders. Compare an object you own with another object's identifier.</p></details>
+</section></main></div></body></html>
